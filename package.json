@@ -15,9 +15,11 @@
   "bugs": {
     "url": "https://github.com/mk-pmb/initrd-extender/issues"
   },
+  "npmInstallUrl": { "default": "repo:" },
   "contributors": [],
 
   "private": true, "license": "ISC",
+  "main": "util/expose_pkgmeta_as_node_module.mjs",
 
 
   "engines": { "busybox": ">=1.21.1" }
